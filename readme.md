@@ -1,1 +1,2 @@
 podstawy gita
+linia druga
